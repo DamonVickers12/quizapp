@@ -47,7 +47,9 @@ The blueprint creates:
 - `DATABASE_URL` wired automatically from the database
 - Generated `JWT_SECRET`
 - `GEMINI_MODEL=gemini-2.5-flash`
-- Pre-deploy schema + grader seed command
+- Build step that installs dependencies, initializes the schema, and seeds the grader account
+
+Render free web services do not support `preDeployCommand`, so the database setup runs in the Blueprint `buildCommand`.
 
 Expected backend health URL:
 

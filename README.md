@@ -169,11 +169,10 @@ Backend on Render:
 1. Push this project to GitHub.
 2. Create a Render PostgreSQL database.
 3. Create a Render Web Service for the `backend` folder.
-4. Use build command `npm install`.
+4. Use build command `npm install && npm run db:init && npm run seed`.
 5. Use start command `node server.js`.
 6. Add `DATABASE_URL`, `JWT_SECRET`, `GEMINI_API_KEY`, `CORS_ORIGIN`, and `PORT`.
-7. Run `npm run db:init --prefix backend` against the Render database.
-8. Run `npm run seed --prefix backend` to create the grader account.
+7. The build command initializes the schema and creates the grader account.
 
 Frontend on Vercel:
 
