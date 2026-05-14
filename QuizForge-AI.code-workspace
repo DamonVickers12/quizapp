@@ -1,0 +1,23 @@
+{
+  "folders": [
+    {
+      "name": "QuizForge AI",
+      "path": "."
+    },
+    {
+      "name": "Backend API",
+      "path": "backend"
+    },
+    {
+      "name": "Frontend App",
+      "path": "frontend"
+    }
+  ],
+  "settings": {
+    "editor.formatOnSave": true,
+    "files.exclude": {
+      "**/node_modules": true,
+      "**/dist": true
+    }
+  }
+}

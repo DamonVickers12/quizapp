@@ -1,0 +1,16 @@
+{
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "files.exclude": {
+    "**/node_modules": true,
+    "**/dist": true
+  },
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/dist": true,
+    "**/package-lock.json": true
+  },
+  "javascript.preferences.importModuleSpecifier": "relative",
+  "npm.packageManager": "npm",
+  "terminal.integrated.cwd": "${workspaceFolder}"
+}
